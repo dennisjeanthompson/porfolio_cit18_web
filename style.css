@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+header {
+  background-color: #0ea5a4;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: white;
+  color: #0ea5a4;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 1.5rem;
+}
+
+section {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #0ea5a4;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  margin-bottom: 0.8rem;
+  padding: 0.6rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #0ea5a4;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e5e7eb;
+}
+
+/* Dark mode */
+.dark {
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+.dark section {
+  background-color: #1e293b;
+}
+
+.dark header {
+  background-color: #06b6d4;
+}
